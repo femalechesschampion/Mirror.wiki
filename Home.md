@@ -48,7 +48,8 @@ _An example: a key hovers overhead in the air, trapped inside a box. You jump, t
 
 ## MVP Milestones
 * Week 1 (7/7 - 7/11/2014)
-  - [ ] Finish controls and make sure the buttons work as they were intended to
+  - [x] Finish controls and make sure the buttons work as they were intended to
+    - [ ] Put a delay before the physics impulse is applied(for the jump only)
   - [ ] Start working on the mirror thingie
   - [x] Draw and confirm ideas for the hero
 * Week 2 (7/14 - 7/18/2014) - finishing a playable build
