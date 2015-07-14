@@ -49,14 +49,14 @@ _An example: a key hovers overhead in the air, trapped inside a box. You jump, t
 ## MVP Milestones
 * Week 1 (7/7 - 7/11/2014)
   - [x] Finish controls and make sure the buttons work as they were intended to
-  - [ ] Start working on the mirror thingie
+  - [x] Start working on the mirror thingie
   - [x] Draw and confirm ideas for the hero
 * Week 2 (7/14 - 7/18/2014) - finishing a playable build
-  - [ ] Finish the mirror thingie
-  - [ ] Design and draw stage 1 for a paper prototype
+  - [x] Finish the mirror thingie
+  - [x] Design, draw and implement level 1 for a paper prototype
 * Week 3 (7/21 - 7/25/2014)
   - [ ] Finish animations for the hero
-  - [ ] Implement stage 1
+  - [ ] Design, draw and implement level 2-5 for a paper prototype
 * Week 4 (7/28 - 8/1/2014) - finishing core gameplay
   - [ ] Put the story into the puzzle
 * Week 5 (8/4 - 8/8/2014)
