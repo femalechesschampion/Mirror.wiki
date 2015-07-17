@@ -53,10 +53,10 @@ _An example: a key hovers overhead in the air, trapped inside a box. You jump, t
   - [x] Draw and confirm ideas for the hero
 * Week 2 (7/14 - 7/18/2014) - finishing a playable build
   - [x] Finish the mirror thingie
-  - [x] Design, draw and implement level 1 for a paper prototype
+  - [x] Design, draw and implement level 1 from a paper prototype
 * Week 3 (7/21 - 7/25/2014)
   - [ ] Finish animations for the hero
-  - [ ] Design, draw and implement level 2-5 for a paper prototype
+  - [ ] Design, draw and implement level 2-5 from a paper prototype
 * Week 4 (7/28 - 8/1/2014) - finishing core gameplay
   - [ ] Put the story into the puzzle
 * Week 5 (8/4 - 8/8/2014)
